@@ -1,0 +1,5 @@
+{
+  "name": " Quiz Maker",
+  "description": "An intelligent quiz making application that generates quizzes from user-provided text, documents, or PDFs. Set a timer and test your knowledge with auto-generated MCQs.",
+  "requestFramePermissions": []
+}
